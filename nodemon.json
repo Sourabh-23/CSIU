@@ -1,0 +1,14 @@
+{
+  "ignore": [
+    "uploads/userimport/*.json",
+    "uploads/userimport/*.csv",
+    "uploads/school/employeeimport/*.json",
+    "uploads/school/export/*.json",
+    "uploads/solutionproviderimport/*.json",
+    "uploads/solutionproviderimport/*.csv",
+    "uploads/schoolImports/*.json",
+    "uploads/schoolImports/*.csv",
+    "uploads/userImports/*.json",
+    "uploads/userImports/*.csv"
+  ]
+}

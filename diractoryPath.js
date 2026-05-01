@@ -1,0 +1,1 @@
+exports.diractoryPath = __dirname;
